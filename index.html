@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>貪吃蛇遊戲 localStorage 版</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>貪吃蛇遊戲</h1>
+
+  <div class="game-info">
+    <p>目前分數：<span id="score">0</span></p>
+    <p>本機最高分：<span id="highScore">0</span></p>
+  </div>
+
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+  <div class="buttons">
+    <button id="startBtn">開始遊戲</button>
+    <button id="restartBtn">重新開始</button>
+    <button id="clearBtn">清除本機最高分</button>
+  </div>
+
+  <p class="tip">操作方式：使用鍵盤方向鍵控制貪吃蛇。</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

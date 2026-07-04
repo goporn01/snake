@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: "Microsoft JhengHei", Arial, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 24px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+canvas {
+  background: #111;
+  border: 6px solid #333;
+}
+
+.buttons {
+  margin-top: 16px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 4px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+.tip {
+  color: #555;
+}
